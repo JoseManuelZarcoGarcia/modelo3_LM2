@@ -1,0 +1,11 @@
+@charset "UTF-8";
+
+.mi-tabla,
+.mi-tabla th,
+.mi-tabla td {
+  border: 1px solid black;
+}
+
+.mi-tabla {
+  border-collapse: collapse;
+}

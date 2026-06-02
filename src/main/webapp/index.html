@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+	<form action="">
+		<fieldset>
+
+			<legend>Patata</legend>
+
+			<select name="clase" id="tipoDeDispositivo">
+
+				<option value="0" disabled selected>tipo de dispositivo</option>
+
+				<option value="1">PC</option>
+
+				<option value="2">Servidor</option>
+
+				<option value="3">Red</option>
+
+				<option value="4">Impresora</option>
+
+			</select><br> 
+			<label> descripción del problema<textarea name="descripcion" id="descripcionDelProblema"></textarea></label><br> 
+			<label>fecha en la que ocurrió el fallo <input type="date" id="fechaDelFallo"></label><br> 
+			<label>código de la sala <input type="text" id="codigoDeLaLala"></label><br>
+			<br>
+			<!-- ejemplo: S-105 -->
+			<button id="btnGuardar">guardar</button>
+
+		</fieldset>
+
+	</form>
+
+	<table class="mi-tabla">
+		<caption>tabla de objetos</caption>
+		<thead>
+			<tr>
+				<td>Tipo de dispositivo</td>
+				<td>Descripcion del problema</td>
+				<td>fecha</td>
+				<td>codigo de sala</td>
+				<td>Botones</td>
+			</tr>
+		</thead>
+		<tbody id="cuerpoTabla">
+			
+		</tbody>
+	</table>
+<script type="text/javascript" src="scripts.js"></script>
+</body>
+</html>
